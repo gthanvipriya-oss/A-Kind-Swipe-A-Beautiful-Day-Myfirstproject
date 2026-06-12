@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>A Kind Swipe, A Beautiful Day</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>A Kind Swipe, A Beautiful Day</h2>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Mission</a></li>
+                <li><a href="#">Causes</a></li>
+                <li><a href="#">Impact</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Giving a Beautiful Day with a Kind Swipe</h1>
+
+        <h3>Transforming Lives with a Kind Swipe</h3>
+
+        <p>
+            A small gesture can create big smiles and bring hope to those who need it most.
+            It's not just a swipe; it's a step toward a better day, an act of kindness that
+            can transform lives. Every swipe creates a brighter day.
+        </p>
+        <p class="cta-text">
+            One swipe. One act of kindness. One beautiful day.
+        </p>
+        <a href="#mission" class="hero-btn">Start Spreading Kindness</a>
+    </section>
+    <!-- our main mission -->
+    <section id="mission" class="mission">
+        <h2>Our Mission</h2>
+        <p>
+            We believe that even the smallest act of kindness can create meaningful change.
+            <strong>Through a simple kind swipe—acting as a small monetary donation—</strong>we aim to inspire hope, support education, fight hunger, and provide care for animals in need. Every swipe is a step toward gifting someone a beautiful day.
+        </p>
+    </section>
+    <!-- Section cards arrangement -->
+    <section class="cards">
+        <h2>Choose a Cause to Transform</h2>
+        <p class="cards-subtitle">Please click on a cause you would like to support and witness its future transformation.</p>
+        <div class="card-container">
+
+            <a href="#impact-section-food" class="card-link">
+                <div class="card">
+                    <div class="card-content before-state">
+                        <div class="icon food-icon">🍽️</div>
+                        <h3>An Empty Plate</h3>
+                    </div>
+                    <div class="card-content after-state">
+                        <div class="icon food-icon-after">🍛🥛</div>
+                        <h3>A Nourishing Meal</h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#impact-section-edu" class="card-link">
+                <div class="card">
+                    <div class="card-content before-state">
+                        <div class="icon edu-icon">🙇🏽‍♀️</div>
+                        <h3>A Child Pleading</h3>
+                    </div>
+                    <div class="card-content after-state">
+                        <div class="icon edu-icon-after">🎒👩🏻‍🎓</div>
+                        <h3>A Child Learning</h3>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#impact-section-animal" class="card-link">
+                <div class="card">
+                    <div class="card-content before-state">
+                        <div class="icon shelter-icon">🏚️</div>
+                        <h3>A Lonely Animal</h3>
+                    </div>
+                    <div class="card-content after-state">
+                        <div class="icon shelter-icon-after">🐕🏠</div>
+                        <h3>With Safe Shelter</h3>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </section>
+    <!-- Section-4: Imapct Stories for 1 swipe-->
+    <section class="impact">
+        
+        <div id="impact-section-food" class="scroll-anchor"></div>
+        <div id="impact-section-edu" class="scroll-anchor"></div>
+        <div id="impact-section-animal" class="scroll-anchor"></div>
+
+        <h2>Our Tangible Impact</h2>
+        <p class="impact-subtitle">Every single action ripples into a lifetime of change.<br><br> There by choosing each cause in the above, Here we can see how the future will transform into an unforgottable change in the below.</p>
+        
+        <div class="impact-container">
+            <div class="impact-box food-box">
+                <div class="impact-number">1 Swipe</div>
+                <div class="impact-arrow">➔</div>
+                <div class="impact-desc">A homeless family gets a fresh, warm nourishing meal.</div>
+            </div>
+
+            <div class="impact-box edu-box">
+                <div class="impact-number">1 Swipe</div>
+                <div class="impact-arrow">➔</div>
+                <div class="impact-desc">A child receives essential school supplies for a month.</div>
+            </div>
+
+            <div class="impact-box animal-box">
+                <div class="impact-number">1 Swipe</div>
+                <div class="impact-arrow">➔</div>
+                <div class="impact-desc">A helpless animal finds food and a safe sanctuary.</div>
+            </div>
+        </div>
+        <div class="next-section-pointer">
+            <a href="#join-movement-section" class="spread-love-btn">Are you ready to spread love? ➔</a>
+        </div>
+    </section>
+    <!-- Section-5: Swipe now -->
+    <section id="join-movement-section" class="join-movement">
+        <h2>Be the Reason Someone Smiles Today</h2>
+        <p>Your small interaction can rewrite someone's story. Let's make today beautiful.</p>
+        <p class="payment-instruction">To make a monetary donation, please press the Swipe Now button below:</p>
+        <div class="swipe-btn-container">
+            <a href="payment.html" class="real-swipe-btn">Swipe Now ➔</a>
+        </div>
+    </section>
+    <!-- Section-6: Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>A Kind Swipe, A Beautiful Day</h3>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Contact Us</a>
+            </div>
+            <p>&copy; 2026 A Kind Swipe. Built with Love & Kindness.</p>
+        </div>
+    </footer>
+    <script>
+        // Page load/refresh avvagaane instant ga top ki scroll chesthundhi
+        if (history.scrollRestoration) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+
+        // URL hash tokens (#) unte clear chesthundhi
+        if (performance.navigation.type === 1) {
+            window.location.hash = '';
+        }
+    </script>
+</body>
+</html>

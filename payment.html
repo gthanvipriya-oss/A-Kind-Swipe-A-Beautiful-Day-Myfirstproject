@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Love - Secure Payment Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Urbanist', sans-serif;
+            background-color: #f3f9ff;
+            background-image: linear-gradient(rgba(243, 249, 255, 0.95), rgba(243, 249, 255, 0.95));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .payment-container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(10, 38, 71, 0.1);
+            text-align: center;
+            position: relative;
+            border: 1px solid rgba(77, 168, 218, 0.2);
+        }
+
+        .logo-area {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0A2647;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-area i {
+            color: #4DA8DA;
+        }
+
+        h2 {
+            color: #0A2647;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #64748b;
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .amount-input-group {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .amount-input-group span {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 22px;
+            font-weight: 700;
+            color: #0A2647;
+        }
+
+        .pay-input {
+            width: 100%;
+            padding: 15px 15px 15px 45px;
+            font-size: 22px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            color: #0A2647;
+            font-weight: 700;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .pay-input:focus {
+            border-color: #4DA8DA;
+            box-shadow: 0 0 0 4px rgba(77, 168, 218, 0.1);
+        }
+
+        /* Input placeholder color styling */
+        .pay-input::placeholder {
+            color: #cbd5e1;
+            font-weight: 500;
+        }
+
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .method-icon {
+            font-size: 24px;
+            color: #94a3b8;
+            transition: 0.3s;
+        }
+
+        .method-icon:hover {
+            color: #0A2647;
+        }
+
+        .proceed-btn {
+            background-color: #ffca2c; 
+            color: #0A2647;
+            border: none;
+            padding: 16px;
+            width: 100%;
+            font-size: 18px;
+            font-weight: 700;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(255, 202, 44, 0.3);
+        }
+
+        .proceed-btn:hover {
+            background-color: #0A2647;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(10, 38, 71, 0.2);
+        }
+
+        .security-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: #22c55e;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 25px;
+            color: #4DA8DA;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            color: #0A2647;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="payment-container">
+        <div class="logo-area">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span>Spread Love</span>
+        </div>
+
+        <h2>Make an Impact 🌟</h2>
+        <p>Every swipe you make contributes directly to providing meals, education, and shelter.</p>
+        
+        <div class="amount-input-group">
+            <span>₹</span>
+            <input type="number" class="pay-input" placeholder="Enter an Amount" autofocus>
+        </div>
+
+        <div class="payment-methods">
+            <i class="fa-brands fa-cc-visa method-icon"></i>
+            <i class="fa-brands fa-cc-mastercard method-icon"></i>
+            <i class="fa-brands fa-google-pay method-icon"></i>
+            <i class="fa-brands fa-apple-pay method-icon"></i>
+        </div>
+        
+        <button class="proceed-btn" onclick="handlePayment()">Complete Swipe Payment</button>
+        
+        <div class="security-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            128-bit SSL Secure Portal
+        </div>
+
+        <a href="index.html" class="back-link">← Go Back to Website</a>
+    </div>
+
+    <script>
+        function handlePayment() {
+            const amount = document.querySelector('.pay-input').value;
+            if(amount > 0) {
+                // Showing the exact beautiful message you fell in love with!
+                alert("Demo Payment Successful! Thank you for spreading love. ❤️");
+                // Immediately auto-redirecting to the original main homepage cleanly
+                window.location.href = "index.html"; 
+            } else {
+                alert("Please enter an amount to swipe and spread love.");
+            }
+        }
+    </script>
+
+</body>
+</html>
