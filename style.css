@@ -1,0 +1,487 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* Body Styling */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+/* Navbar Styling*/
+nav{
+    background-color: #0A2647;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+/* Logo Styling */
+nav h2{
+    color: gold;
+}
+
+/* Navigation Links */
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Hero Section */
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #EBF3FC 0%, #C4E0E5 50%, #f8f9fa 100%);
+    background-image: url('https://thumbs.dreamstime.com/b/tranquil-sky-serene-cloud-background-soft-fluffy-clouds-floating-across-clear-sky-concept-image-captures-beauty-346723194.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* hero heading */
+.hero h1{
+    font-size: 50px;
+    color: #0A2647;
+}
+
+/* hearo subtitle */
+.hero h3{
+    color: #4DA8DA;
+    margin-top: 15px;
+}
+
+/* hero paragraph */
+.hero p{
+    max-width: 800px;
+    margin: 25px auto;
+    line-height: 1.8;
+}
+
+/* button */
+.hero .hero-btn {
+    background-color: gold;
+    color: #0A2647;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+/* Button hover */
+.hero .hero-btn:hover {
+    background-color: #0A2647;
+    color: white;
+}
+/* nav hover */
+nav ul li a:hover{
+    color: gold;
+}
+/* one act one swipe... */
+.cta-text{
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0A2647;
+}
+/* mission styling */
+.mission{
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+.mission h2{
+    color: #0A2647;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.mission p{
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+}
+/* Section=cards styling */
+.cards{
+    text-align: center;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f8f9fa;
+}
+
+.cards h2{
+    font-size: 40px;
+    color: #0A2647;
+    margin-bottom: 40px;
+}
+/* Card layout */
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+/* individual card design */
+.card{
+    background-color: white;
+    width: 280px;
+    height: 220px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Base Card Content Styling */
+.card-content {
+    text-align: center;
+    transition: all 0.4s ease;
+    position: absolute;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Icons Design */
+.icon {
+    font-size: 35px;
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.food-icon { background-color: #EBF3FC; color: #3182CE; }
+.food-icon-after { background-color: #EBFDF5; color: #319795; }
+.edu-icon { background-color: #EBFDF5; color: #319795; }
+.edu-icon-after { background-color: #FEF3C7; color: #D69E2E; }
+.shelter-icon { background-color: #F3E8FF; color: #805AD5; }
+.shelter-icon-after { background-color: #FCE7F3; color: #D53F8C; }
+
+/* Initial States */
+.after-state {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* HOVER MAGIC EFFECT */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.card:hover .before-state {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+.card:hover .after-state {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card h3{
+    color: #0A2647;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.card p{
+    color: #4DA8DA;
+    font-weight: bold;
+}
+
+/* SECTION 4: IMPACT STORIES */
+.impact {
+    text-align: center;
+    padding: 100px 20px 280px 20px;
+    background: linear-gradient(to bottom, #ffffff 0%, #EBF3FC 100%);
+    position: relative;
+}
+.scroll-anchor {
+    position: absolute;
+    top: -20px;
+    left: 0;
+}
+.impact h2 {
+    font-size: 40px;
+    color: #0A2647;
+    margin-bottom: 15px;
+}
+.impact-subtitle {
+    color: #666;
+    margin-bottom: 60px;
+    font-size: 16px;
+}
+.cards-subtitle {
+    color: #666;
+    margin-top: -5px;
+    margin-bottom: 40px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.impact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Individual Capsule Box Design */
+.impact-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    width: 100%;
+    padding: 25px 45px;
+    border-radius: 50px;
+    border-left: 5px solid #4DA8DA;
+    transition: all 0.4s ease;
+}
+.impact-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    background-color: #ffffff;
+    border-left-color: #0A2647;
+}
+
+/* SECTION 5: JOIN THE MOVEMENT */
+.join-movement {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(to top, #EBF3FC 0%, #ffffff 100%); 
+}
+.join-movement h2 {
+    font-size: 38px;
+    color: #0A2647;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.join-movement p {
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto 35px auto;
+    line-height: 1.6;
+}
+.cta-btn-large {
+    background-color: gold;
+    color: #0A2647;
+    border: none;
+    padding: 16px 45px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+    transition: all 0.3s ease;
+}
+.cta-btn-large:hover {
+    background-color: #0A2647;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(10, 38, 71, 0.3);
+}
+
+/* SECTION 6: FOOTER */
+footer {
+    background-color: #0A2647;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+.footer-content h3 {
+    color: gold; 
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.footer-links {
+    margin-bottom: 20px;
+}
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.footer-links a:hover {
+    color: gold;
+}
+footer p {
+    font-size: 13px;
+    color: #94a3b8;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+/* CSS TARGET HIGHLIGHT MAGIC */
+#impact-section-food:target ~ .impact-container .food-box {
+    background-color: #ffffff; 
+    border-left: 8px solid #0A2647; 
+    transform: scale(1.05); 
+    box-shadow: 0 15px 30px rgba(10, 38, 71, 0.15); 
+    animation: highlightGlow 1.5s ease-in-out;
+}
+#impact-section-edu:target ~ .impact-container .edu-box {
+    background-color: #ffffff; 
+    border-left: 8px solid #0A2647; 
+    transform: scale(1.05); 
+    box-shadow: 0 15px 30px rgba(10, 38, 71, 0.15); 
+    animation: highlightGlow 1.5s ease-in-out;
+}
+#impact-section-animal:target ~ .impact-container .animal-box {
+    background-color: #ffffff; 
+    border-left: 8px solid #0A2647; 
+    transform: scale(1.05); 
+    box-shadow: 0 15px 30px rgba(10, 38, 71, 0.15); 
+    animation: highlightGlow 1.5s ease-in-out;
+}
+
+@keyframes highlightGlow {
+    0% { background-color: #EBF3FC; }
+    100% { background-color: #ffffff; }
+}
+
+.impact-number { font-size: 20px; font-weight: bold; color: #0A2647; flex: 1; text-align: left; }
+.impact-arrow { font-size: 22px; color: #4DA8DA; flex: 1; }
+.impact-desc { font-size: 18px; color: #333; flex: 3; text-align: left; font-weight: 500; }
+
+/* SPREAD LOVE BUTTON */
+.next-section-pointer {
+    margin-top: 60px; 
+    text-align: center;
+}
+.spread-love-btn {
+    display: inline-block;
+    color: #0A2647;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 14px 35px;
+    background-color: transparent;
+    border: 2px dashed #4DA8DA; 
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.spread-love-btn:hover {
+    background-color: gold;
+    border-color: gold;
+    color: #0A2647;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* PREMIUM BUTTON FORMAT */
+.payment-instruction {
+    color: #64748b;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+.swipe-btn-container {
+    margin-top: 10px;
+}
+.real-swipe-btn {
+    display: inline-block;
+    background-color: #0A2647;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 16px 50px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(10, 38, 71, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+.real-swipe-btn:hover {
+    background-color: #ffca2c;
+    color: #0A2647;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(255, 202, 44, 0.4);
+}
+
+/* ==========================================================================
+   MOBILES & TABLETS RESPONSIVE FIXES (Only triggers below 768px width)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Navbar fix */
+    nav {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0;
+    }
+
+    /* Hero heading text resize for mobile screen */
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    /* Impact Box Responsive layout */
+    .impact-box {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 25px 20px;
+        gap: 12px;
+        text-align: center;
+    }
+    .impact-number, .impact-arrow, .impact-desc {
+        text-align: center;
+        flex: none;
+        width: 100%;
+    }
+    .impact-arrow {
+        transform: rotate(90deg); /* Arrow points down on mobile */
+        margin: 5px 0;
+    }
+}
